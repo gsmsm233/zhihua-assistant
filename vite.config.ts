@@ -25,7 +25,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(root, "index.html"),
-        admin: resolve(root, "admin.html"),
         studio: resolve(root, "studio.html"),
         ipad: resolve(root, "ipad.html"),
       },
@@ -39,3 +38,4 @@ export default defineConfig({
     },
   },
 });
+
