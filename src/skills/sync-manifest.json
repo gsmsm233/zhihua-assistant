@@ -1,0 +1,30 @@
+{
+  "source": "C:\\Users\\ghjik\\.dsh\\skills\\kekule-organic-reaction-schemes",
+  "revision": "2026-11-12 teacher-standard-1",
+  "files": {
+    "kekule-organic-reaction-schemes.md": "5a89142388fd941591ba72dc536c1a257b7a741e525178d11126cbfe04dc6c01",
+    "references/lab-report-json.md": "04af9f995723d69537380d2a70dad7258364999325a3a9714029e52ec1948461",
+    "START-HERE.md": "2a35ef9ee975499af9d36f34644fcdc5b520cb87df32c7b914bcd813695c5a42",
+    "references/stepwise-synthesis-json.md": "63db1d52f8a3778d8c8b0bc53b9e92fd28e6b10e006c7b5dee5d5fe225909c1d",
+    "references/native-kcj-format.md": "3f06d95daf28faef22f0db57541c6f4bbf4eee3ddb2481185cba7b23e78c80d1",
+    "references/reaction-mechanism-templates.md": "f41ebe3a786e0898a52e6a7f01d28795327f5fbe92e05f40ac899b71ef123362",
+    "references/model-test-protocol.md": "fa93721a779d6c5adceee59110be9a10c4f6f60d43828fce9cfc92686a2020b3",
+    "templates/organic-mechanism/README.md": "a91afdd84908848f7a964b6b61f8470852581c06d395b03ebcec53e828c5244a",
+    "templates/organic-mechanism/template-index.json": "ee4db748c05e52e3b675af876f5ae4cfe914e24885a5fbcbee6c669170425200",
+    "templates/organic-mechanism/mechanism-template.json": "e52b56b84960947000cf237f1408f3e38f012354c4ca9efb3ad72e356d5f210e",
+    "templates/organic-mechanism/electron-attachment-example.json": "090642fc754b72dfa817559683dbb13e7f1cb525a839751431e0b9cb2d9e3ffe",
+    "templates/organic-mechanism/EtONa-reagent.json": "694e249e9d65fdbd0479f2391a004ff90d5ce1dfea3c1bc6d804bc5244880ab1",
+    "templates/organic-mechanism/HCl-reagent.json": "1afe7fcab4b3044b2750eb3b7c712dca25d8074c77e952c572d3652d19521e00",
+    "templates/organic-mechanism/Cl-minus-reagent.json": "af2d5c4960d554216daddc11450f4e1c9e30f38b4d51a1e627b1004333d65da3",
+    "templates/organic-mechanism/reaction-arrow.json": "c1b8148a535690052a5a2957fb901c25d842218820123fe270c6e2e676be9728",
+    "templates/organic-mechanism/HCl-mechanism-example.json": "d6437800995d7044805465ce704930e7acc9afe7c70c0c70aee2ecb99a5454f1",
+    "organic-lab-report.md": "ca900b6c9c1c677369ae36a6b12a3fb2b43fa98168208bdd0185fdffabafafb1",
+    "templates/organic-lab/teacher-standard.json": "5501823a058554b8f016d6978fd1652e056240a0bba0404f838a838eafc45dba",
+    "templates/organic-lab/blank.json": "cd5ac2c5259c015af814f5298bfc4a74481124db61b30933cdbc8bddce90bf1a"
+  },
+  "excludedFromDefaultPrompt": [
+    "templates/organic-mechanism/HCl-mechanism-example.json",
+    "assets/native-example.kcj"
+  ],
+  "note": "Scoped teacher-lab mode synchronized; full English sample installed. API prompt includes native sample but omits PNG bytes for local deterministic rendering."
+}

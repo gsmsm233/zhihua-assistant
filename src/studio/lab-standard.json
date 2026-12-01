@@ -1,0 +1,206 @@
+{
+  "student": {
+    "name": "",
+    "id": "",
+    "course": "",
+    "date": ""
+  },
+  "report": {
+    "title": "Preparation of Ethyl Acetoacetate — Teacher Demonstration Standard",
+    "purpose": "<ol><li>Explain the Claisen self-condensation of ethyl acetate and the formation of a beta-keto ester.</li><li>Relate dry conditions and sodium consumption to the reaction pathway.</li><li>Demonstrate acidification, liquid–liquid separation, drying and reduced-pressure distillation.</li><li>Calculate limiting-reagent theoretical yield and isolated yield from the recorded quantities.</li></ol>",
+    "principle": "<p>Ethyl acetate undergoes Claisen self-condensation. An ester enolate attacks a second ester molecule; elimination of ethoxide forms the beta-keto ester. Deprotonation of the product drives the condensation, and acid work-up releases ethyl acetoacetate, CH3COCH2COOC2H5. The product exhibits keto–enol tautomerism.</p><p><img style=\"width:671px; height:174px\" width=\"671\" height=\"174\" data-kekule-widget=\"Kekule.ChemWidget.Viewer\" data-render-type=\"2\" data-chem-obj=\"{&quot;id&quot;:&quot;eaa_draft_v2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;root&quot;:{&quot;id&quot;:&quot;o1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;children&quot;:{&quot;id&quot;:&quot;o2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;items&quot;:[{&quot;__type__&quot;:&quot;Kekule.Molecule&quot;,&quot;id&quot;:&quot;ethyl_acetate&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;renderOptions&quot;:{&quot;expanded&quot;:true,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;ctab&quot;:{&quot;nodes&quot;:[{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetate_a1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:0,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetate_a2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:1,&quot;y&quot;:0.6,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetate_a3&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:1,&quot;y&quot;:1.7,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;O&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetate_a4&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:2,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;O&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetate_a5&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:3,&quot;y&quot;:0.6,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetate_a6&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:4,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;}],&quot;anchorNodes&quot;:[],&quot;connectors&quot;:[{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetate_b1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[0,1]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetate_b2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:2,&quot;electronCount&quot;:4,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[1,2]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetate_b3&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[1,3]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetate_b4&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[3,4]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetate_b5&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[4,5]}],&quot;__type__&quot;:&quot;Kekule.StructureConnectionTable&quot;}},{&quot;__type__&quot;:&quot;Kekule.Molecule&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;renderOptions&quot;:{&quot;expanded&quot;:true,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;ctab&quot;:{&quot;nodes&quot;:[{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:8.2,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:9.2,&quot;y&quot;:0.6,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a3&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:9.2,&quot;y&quot;:1.7,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;O&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a4&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:10.2,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a5&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:11.2,&quot;y&quot;:0.6,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a6&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:11.2,&quot;y&quot;:1.7,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;O&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a7&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:12.2,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;O&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a8&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:13.2,&quot;y&quot;:0.6,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_a9&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:14.2,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;}],&quot;anchorNodes&quot;:[],&quot;connectors&quot;:[{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[0,1]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:2,&quot;electronCount&quot;:4,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[1,2]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b3&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[1,3]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b4&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[3,4]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b5&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:2,&quot;electronCount&quot;:4,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[4,5]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b6&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[4,6]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b7&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[6,7]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethyl_acetoacetate_b8&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[7,8]}],&quot;__type__&quot;:&quot;Kekule.StructureConnectionTable&quot;}},{&quot;__type__&quot;:&quot;Kekule.Molecule&quot;,&quot;id&quot;:&quot;ethanol&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;renderOptions&quot;:{&quot;expanded&quot;:true,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;ctab&quot;:{&quot;nodes&quot;:[{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethanol_a1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:16,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethanol_a2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:17,&quot;y&quot;:0.6,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;C&quot;},{&quot;__type__&quot;:&quot;Kekule.Atom&quot;,&quot;id&quot;:&quot;ethanol_a3&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:18,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;charge&quot;:0,&quot;parity&quot;:null,&quot;isotopeId&quot;:&quot;O&quot;}],&quot;anchorNodes&quot;:[],&quot;connectors&quot;:[{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethanol_b1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[0,1]},{&quot;__type__&quot;:&quot;Kekule.Bond&quot;,&quot;id&quot;:&quot;ethanol_b2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;parity&quot;:null,&quot;bondType&quot;:&quot;covalent&quot;,&quot;bondOrder&quot;:1,&quot;electronCount&quot;:2,&quot;isInAromaticRing&quot;:false,&quot;connectedObjs&quot;:[1,2]}],&quot;__type__&quot;:&quot;Kekule.StructureConnectionTable&quot;}},{&quot;__type__&quot;:&quot;Kekule.Glyph.ReactionArrow&quot;,&quot;id&quot;:&quot;reaction_arrow&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:4.6,&quot;y&quot;:0.2,&quot;__type__&quot;:&quot;object&quot;},&quot;ctab&quot;:{&quot;nodes&quot;:[{&quot;__type__&quot;:&quot;Kekule.Glyph.PathGlyphNode&quot;,&quot;id&quot;:&quot;n1&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:0,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;coord3D&quot;:{&quot;x&quot;:0,&quot;y&quot;:0,&quot;z&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;nodeType&quot;:&quot;location&quot;,&quot;pathNodeParams&quot;:{&quot;__type__&quot;:&quot;object&quot;}},{&quot;__type__&quot;:&quot;Kekule.Glyph.PathGlyphNode&quot;,&quot;id&quot;:&quot;n2&quot;,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;coord2D&quot;:{&quot;x&quot;:3,&quot;y&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;coord3D&quot;:{&quot;x&quot;:3,&quot;y&quot;:0,&quot;z&quot;:0,&quot;__type__&quot;:&quot;object&quot;},&quot;nodeType&quot;:&quot;location&quot;,&quot;pathNodeParams&quot;:{&quot;__type__&quot;:&quot;object&quot;}}],&quot;anchorNodes&quot;:[],&quot;connectors&quot;:[{&quot;__type__&quot;:&quot;Kekule.Glyph.PathGlyphConnector&quot;,&quot;id&quot;:&quot;c1&quot;,&quot;interactMode&quot;:2,&quot;coordPos2D&quot;:0,&quot;coordPos3D&quot;:0,&quot;pathType&quot;:&quot;L&quot;,&quot;pathParams&quot;:{&quot;autoOffset&quot;:false,&quot;endArrowType&quot;:&quot;open&quot;,&quot;endArrowSide&quot;:0,&quot;lineCount&quot;:1,&quot;lineLength&quot;:3,&quot;reactionType&quot;:&quot;normal&quot;,&quot;endArrowLength&quot;:0.4,&quot;endArrowWidth&quot;:0.35,&quot;__type__&quot;:&quot;object&quot;},&quot;connectedObjs&quot;:[0,1]}],&quot;__type__&quot;:&quot;Kekule.StructureConnectionTable&quot;},&quot;reactionType&quot;:&quot;normal&quot;},{&quot;__type__&quot;:&quot;Kekule.TextBlock&quot;,&quot;id&quot;:&quot;coefficient&quot;,&quot;coordPos2D&quot;:21,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;coord2D&quot;:{&quot;x&quot;:-0.6,&quot;y&quot;:0.3,&quot;__type__&quot;:&quot;object&quot;},&quot;text&quot;:&quot;2&quot;},{&quot;__type__&quot;:&quot;Kekule.TextBlock&quot;,&quot;id&quot;:&quot;conditions&quot;,&quot;coordPos2D&quot;:21,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;coord2D&quot;:{&quot;x&quot;:4.6,&quot;y&quot;:1.7,&quot;__type__&quot;:&quot;object&quot;},&quot;text&quot;:&quot;1. Na (dry)\\n2. H+&quot;},{&quot;__type__&quot;:&quot;Kekule.TextBlock&quot;,&quot;id&quot;:&quot;plus&quot;,&quot;coordPos2D&quot;:21,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;coord2D&quot;:{&quot;x&quot;:15.1,&quot;y&quot;:0.3,&quot;__type__&quot;:&quot;object&quot;},&quot;text&quot;:&quot;+&quot;},{&quot;__type__&quot;:&quot;Kekule.TextBlock&quot;,&quot;id&quot;:&quot;reactant_name&quot;,&quot;coordPos2D&quot;:21,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;coord2D&quot;:{&quot;x&quot;:0.2,&quot;y&quot;:-1,&quot;__type__&quot;:&quot;object&quot;},&quot;text&quot;:&quot;Ethyl acetate&quot;},{&quot;__type__&quot;:&quot;Kekule.TextBlock&quot;,&quot;id&quot;:&quot;product_name&quot;,&quot;coordPos2D&quot;:21,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;coord2D&quot;:{&quot;x&quot;:8.8,&quot;y&quot;:-1,&quot;__type__&quot;:&quot;object&quot;},&quot;text&quot;:&quot;Ethyl acetoacetate&quot;},{&quot;__type__&quot;:&quot;Kekule.TextBlock&quot;,&quot;id&quot;:&quot;byproduct_name&quot;,&quot;coordPos2D&quot;:21,&quot;coordPos3D&quot;:0,&quot;needRecalcSize&quot;:true,&quot;coord2D&quot;:{&quot;x&quot;:16,&quot;y&quot;:-1,&quot;__type__&quot;:&quot;object&quot;},&quot;text&quot;:&quot;Ethanol&quot;}],&quot;__type__&quot;:&quot;Kekule.ChemObjList&quot;},&quot;__type__&quot;:&quot;Kekule.ChemSpaceElement&quot;},&quot;enableAutoId&quot;:true,&quot;screenSize&quot;:{&quot;__type__&quot;:&quot;object&quot;},&quot;__type__&quot;:&quot;Kekule.ChemSpace&quot;}\" data-draw-options=\"{&quot;autofitContextPadding&quot;:45,&quot;_spectrum_render_enable_sub_bounds&quot;:true,&quot;color&quot;:null}\" data-predefined-setting=\"basic\" data-auto-size=\"true\" data-background-color=\"#ffffff\"></p><p>Carbon-containing net transformation after acid work-up: 2 CH3COOC2H5 → CH3COCH2COOC2H5 + C2H5OH.</p><p>For the classical metallic-sodium route, the bookkeeping equation is 2 CH3COOC2H5 + 2 Na → CH3COCHNaCOOC2H5 + C2H5ONa + H2. Acidification protonates the product enolate and ethoxide. Sodium is consumed rather than acting as a trace catalyst.</p><p>Moisture consumes reactive sodium and promotes competing hydrolysis. Hydrogen and flammable solvent vapour require ventilation and exclusion of ignition sources. Distillation pressure must be reported with the collected boiling range.</p>",
+    "constants": [
+      {
+        "number": 1,
+        "compound": "Ethyl acetate",
+        "MW": "88.11",
+        "mp": "-84",
+        "bp": "77.1",
+        "density": "0.902",
+        "solubility": "Partially soluble in water; miscible with ethanol and many organic solvents. Density is an approximate room-temperature reference; boiling point is at atmospheric pressure.",
+        "hazards": [
+          "H225",
+          "H319"
+        ],
+        "dataSource": "PubChem, Ethyl acetate (CAS 141-78-6); pure-substance reference. H336: May cause drowsiness or dizziness (not available in the target selector)."
+      },
+      {
+        "number": 2,
+        "compound": "Sodium",
+        "MW": "22.99",
+        "mp": "97.8",
+        "bp": "883",
+        "density": "0.97",
+        "solubility": "Reacts violently with water and reacts with alcohols, releasing hydrogen; do not describe it as water-soluble. Density is an approximate room-temperature reference.",
+        "hazards": [
+          "H260",
+          "H314"
+        ],
+        "dataSource": "PubChem, Sodium (CAS 7440-23-5); sodium-metal reference. Classification depends on physical form and storage medium."
+      },
+      {
+        "number": 3,
+        "compound": "Acetic acid",
+        "MW": "60.05",
+        "mp": "16.6",
+        "bp": "118",
+        "density": "1.049",
+        "solubility": "Miscible with water and ethanol. These constants and hazard selections describe glacial acetic acid, not an unspecified aqueous acidification solution. Specify the actual concentration in the reagent note.",
+        "hazards": [
+          "H226",
+          "H314"
+        ],
+        "dataSource": "PubChem, Acetic acid (CAS 64-19-7); glacial acetic acid reference."
+      },
+      {
+        "number": 4,
+        "compound": "Ethanol",
+        "MW": "46.07",
+        "mp": "-114.1",
+        "bp": "78.3",
+        "density": "0.789",
+        "solubility": "Miscible with water. Reference constants are for near-pure ethanol, not 95% ethanol. Inclusion does not authorize a residual-sodium treatment; that requires the instructor-approved procedure.",
+        "hazards": [
+          "H225",
+          "H319"
+        ],
+        "dataSource": "PubChem, Ethanol (CAS 64-17-5); near-pure ethanol reference."
+      },
+      {
+        "number": 5,
+        "compound": "Water",
+        "MW": "18.02",
+        "mp": "0",
+        "bp": "100",
+        "density": "0.998",
+        "solubility": "Miscible with ethanol and acetic acid; only partially miscible with ethyl acetate. Density is approximately at 20 °C; boiling point is at atmospheric pressure. Never add to a mixture containing unreacted metallic sodium.",
+        "hazards": [],
+        "dataSource": "Standard water property reference; normal boiling and melting points."
+      },
+      {
+        "number": 6,
+        "compound": "Sodium sulfate, anhydrous",
+        "MW": "142.04",
+        "mp": "884",
+        "bp": "",
+        "density": "2.68",
+        "solubility": "Soluble in water; practically insoluble in common organic solvents. Use only if specified or accepted by the course manual. No boiling-point value is supplied in this draft.",
+        "hazards": [],
+        "dataSource": "PubChem, Sodium sulfate (CAS 7757-82-6); anhydrous solid reference."
+      },
+      {
+        "number": 7,
+        "compound": "Ethyl acetoacetate",
+        "MW": "130.14",
+        "mp": "-45",
+        "bp": "180.8",
+        "density": "1.029",
+        "solubility": "Limited solubility in water; soluble in ethanol and many organic solvents. Density is approximately at 20 °C. The listed boiling point is an atmospheric reference, not a reduced-pressure collection temperature; literature values vary by source.",
+        "hazards": [
+          "H319"
+        ],
+        "dataSource": "ChemicalBook and Loba Chemie, Ethyl acetoacetate (CAS 141-97-9); pure-substance reference. Supplier classifications may additionally include H227."
+      }
+    ],
+    "dosage": [
+      {
+        "number": 1,
+        "name": "Dry ethyl acetate",
+        "formula": "C4H8O2",
+        "dosage": "",
+        "unit": "mL",
+        "note": "Starting material and reaction medium."
+      },
+      {
+        "number": 2,
+        "name": "Sodium metal",
+        "formula": "Na",
+        "dosage": "",
+        "unit": "g",
+        "note": "Metallic-sodium route; sodium is consumed."
+      },
+      {
+        "number": 3,
+        "name": "Acetic acid for acidification",
+        "formula": "C2H4O2",
+        "dosage": "",
+        "unit": "mL",
+        "note": "Acidification; record concentration and endpoint."
+      },
+      {
+        "number": 4,
+        "name": "Ethanol (work-up, when used)",
+        "formula": "C2H6O",
+        "dosage": "",
+        "unit": "mL",
+        "note": "Work-up reagent, when used."
+      },
+      {
+        "number": 5,
+        "name": "Water",
+        "formula": "H2O",
+        "dosage": "",
+        "unit": "mL",
+        "note": "Aqueous work-up after reactive sodium has been removed."
+      },
+      {
+        "number": 6,
+        "name": "Anhydrous sodium sulfate",
+        "formula": "Na2SO4",
+        "dosage": "",
+        "unit": "g",
+        "note": "Drying agent for the organic phase."
+      }
+    ],
+    "apparatus": "Dry reaction flask, mechanical or magnetic stirrer, reflux condenser, moisture-exclusion arrangement with an unblocked gas outlet, controlled electric heater, thermometer, separating funnel, receiving vessels, drying-agent filtration equipment, reduced-pressure distillation assembly, vacuum trap, pressure gauge, balance and measuring glassware.",
+    "procedures": [
+      {
+        "number": 1,
+        "procedures": "Assemble dry glassware in a fume hood with stirring, temperature monitoring and an unblocked gas outlet. Exclude ignition sources and provide suitable eye and skin protection.",
+        "observations": "Expected: Dry apparatus and a clear gas outlet."
+      },
+      {
+        "number": 2,
+        "procedures": "Charge dry ethyl acetate and carry out the sodium addition with controlled stirring and cooling. Record reagent quantities and the reaction temperature.",
+        "observations": "Expected: Gas evolution and warming; gradual change in the sodium and formation of a viscous mixture or sodium-salt suspension."
+      },
+      {
+        "number": 3,
+        "procedures": "Maintain the reaction conditions for condensation and record the reaction time. Check for residual reactive sodium before proceeding to aqueous or acidic work-up.",
+        "observations": "Expected: Changes in gas evolution and mixture consistency; inspect the mixture for residual metal."
+      },
+      {
+        "number": 4,
+        "procedures": "Cool the mixture and, after reactive sodium has been removed, acidify using the specified acid concentration and endpoint. Limit prolonged strongly acidic or basic exposure of the beta-keto ester.",
+        "observations": "Expected: Heat release during acidification; redistribution or dissolution of salts and formation of liquid phases."
+      },
+      {
+        "number": 5,
+        "procedures": "Separate the product-containing organic phase and perform the required washes or extractions. Confirm layer identity and vent the separating funnel during mixing.",
+        "observations": "Expected: Two liquid phases; note any emulsion and retain the product-containing layer."
+      },
+      {
+        "number": 6,
+        "procedures": "Dry the organic phase with anhydrous sodium sulfate and separate the drying agent without transferring solids.",
+        "observations": "Expected: Clear organic liquid and freely moving drying-agent particles after sufficient drying."
+      },
+      {
+        "number": 7,
+        "procedures": "Remove low-boiling material and collect ethyl acetoacetate by reduced-pressure distillation. Record absolute pressure, head-temperature range and fraction boundaries; do not distil to dryness.",
+        "observations": "Expected: A colourless to pale-yellow product fraction; record the observed pressure and temperature together."
+      },
+      {
+        "number": 8,
+        "procedures": "Collect the product in a tared receiver. Determine its mass and record the required characterization data before calculating the isolated yield.",
+        "observations": "Expected: Record product appearance, receiver masses and characterization results."
+      }
+    ],
+    "data": "<table><thead><tr><th>Measurement</th><th>Value</th><th>Unit</th></tr></thead><tbody><tr><td>Ethyl acetate volume</td><td></td><td>mL</td></tr><tr><td>Ethyl acetate purity</td><td></td><td>mass fraction</td></tr><tr><td>Sodium mass</td><td></td><td>g</td></tr><tr><td>Acid concentration</td><td></td><td>mol/L</td></tr><tr><td>Reaction time</td><td></td><td>min</td></tr><tr><td>Reaction temperature</td><td></td><td>°C</td></tr><tr><td>Receiver tare mass</td><td></td><td>g</td></tr><tr><td>Receiver and product mass</td><td></td><td>g</td></tr><tr><td>Distillation pressure (absolute)</td><td></td><td>kPa</td></tr><tr><td>Collected temperature range</td><td></td><td>°C</td></tr></tbody></table>",
+    "productAppearance": "Reference appearance: colourless to pale-yellow liquid.",
+    "calculations": "<p>n(ethyl acetate) = V × rho × w / 88.11, with V in mL, rho in g/mL and w as the purity mass fraction.</p><p>n(Na) = m(Na) × w(Na) / 22.99, with mass in g.</p><p>For the metallic-sodium equation in Principle: n(theoretical product) = min[n(ethyl acetate)/2, n(Na)/2].</p><p>m(theoretical product) = n(theoretical product) × 130.14 g/mol.</p><p>m(isolated product) = m(receiver and product) − m(empty receiver).</p><p>Isolated yield (%) = m(isolated product) / m(theoretical product) × 100. A purity-corrected yield uses an independently measured product purity.</p>",
+    "discussion": "<p>Water decreases the effective amount of sodium and can increase ester hydrolysis. Product-enolate formation helps drive the Claisen condensation; acidification releases the neutral beta-keto ester.</p><p>Losses can arise from incomplete conversion, transfer, emulsions, drying-agent retention and fraction selection. Compare the recorded distillation temperature with a reference at the same pressure rather than with the normal boiling point alone.</p><p>Interpret the available IR, NMR or chromatographic data to assess the beta-keto ester, keto–enol tautomerism and residual ethyl acetate. Appearance alone does not establish identity or purity.</p><p>Keep sodium away from water, exclude flames and sparks during hydrogen evolution, vent gas-producing apparatus and separate reactive residues from ordinary aqueous waste. H336 for ethyl acetate is recorded in the property table because the target selector does not provide that code.</p>",
+    "conclusion": "<p>Claisen self-condensation followed by acid work-up provides ethyl acetoacetate. The demonstration connects ester-enolate chemistry with phase separation, drying and reduced-pressure purification. Evaluate the recorded yield, distillation data and characterization results together to assess product recovery and purity.</p>",
+    "originalWork": ""
+  },
+  "exportedAt": "2026-11-12T12:00:23.417871+00:00"
+}

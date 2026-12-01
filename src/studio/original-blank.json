@@ -1,0 +1,51 @@
+{
+  "student": {
+    "name": "",
+    "id": "",
+    "course": "",
+    "date": "2026-11-15"
+  },
+  "report": {
+    "title": "<br>",
+    "purpose": "",
+    "principle": "",
+    "constants": [
+      {
+        "number": 7,
+        "compound": "",
+        "MW": "",
+        "mp": "",
+        "bp": "",
+        "density": "",
+        "solubility": "",
+        "hazards": [],
+        "dataSource": ""
+      }
+    ],
+    "dosage": [
+      {
+        "number": 6,
+        "name": "",
+        "formula": "",
+        "dosage": "",
+        "unit": "",
+        "note": ""
+      }
+    ],
+    "apparatus": "<br>",
+    "procedures": [
+      {
+        "number": 8,
+        "procedures": "",
+        "observations": ""
+      }
+    ],
+    "data": "<br>",
+    "productAppearance": "<br>",
+    "calculations": "<p><br></p>",
+    "discussion": "<p><br></p>",
+    "conclusion": "<p><br></p>",
+    "originalWork": ""
+  },
+  "exportedAt": "2026-11-15T13:48:47.148Z"
+}

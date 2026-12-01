@@ -1,0 +1,85 @@
+{
+  "__type__": "Kekule.Glyph.ReactionArrow",
+  "id": "reaction_1",
+  "coordPos2D": 0,
+  "coordPos3D": 0,
+  "coord2D": {
+    "x": 6,
+    "y": -3,
+    "__type__": "object"
+  },
+  "ctab": {
+    "nodes": [
+      {
+        "__type__": "Kekule.Glyph.PathGlyphNode",
+        "id": "reaction_1_tail",
+        "coordPos2D": 0,
+        "coordPos3D": 0,
+        "coord2D": {
+          "x": 0,
+          "y": 0,
+          "__type__": "object"
+        },
+        "coord3D": {
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "__type__": "object"
+        },
+        "nodeType": "location",
+        "pathNodeParams": {
+          "__type__": "object"
+        }
+      },
+      {
+        "__type__": "Kekule.Glyph.PathGlyphNode",
+        "id": "reaction_1_head",
+        "coordPos2D": 0,
+        "coordPos3D": 0,
+        "coord2D": {
+          "x": 1.4,
+          "y": 0,
+          "__type__": "object"
+        },
+        "coord3D": {
+          "x": 1.4,
+          "y": 0,
+          "z": 0,
+          "__type__": "object"
+        },
+        "nodeType": "location",
+        "pathNodeParams": {
+          "__type__": "object"
+        }
+      }
+    ],
+    "anchorNodes": [],
+    "connectors": [
+      {
+        "__type__": "Kekule.Glyph.PathGlyphConnector",
+        "id": "reaction_1_line",
+        "interactMode": 2,
+        "coordPos2D": 0,
+        "coordPos3D": 0,
+        "pathType": "L",
+        "pathParams": {
+          "autoOffset": false,
+          "endArrowType": "open",
+          "endArrowSide": 0,
+          "lineCount": 1,
+          "lineLength": 1.4,
+          "reactionType": "normal",
+          "endArrowLength": 0.28,
+          "endArrowWidth": 0.25,
+          "__type__": "object"
+        },
+        "connectedObjs": [
+          0,
+          1
+        ]
+      }
+    ],
+    "__type__": "Kekule.StructureConnectionTable"
+  },
+  "reactionType": "normal"
+}

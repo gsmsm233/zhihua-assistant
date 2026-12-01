@@ -1,0 +1,594 @@
+{
+  "id": "native_mechanism_component_template",
+  "coordPos2D": 0,
+  "coordPos3D": 0,
+  "root": {
+    "id": "o1",
+    "coordPos2D": 0,
+    "coordPos3D": 0,
+    "children": {
+      "id": "o2",
+      "coordPos2D": 0,
+      "coordPos3D": 0,
+      "items": [
+        {
+          "__type__": "Kekule.Molecule",
+          "id": "donor_molecule",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "needRecalcSize": true,
+          "renderOptions": {
+            "expanded": true,
+            "__type__": "object"
+          },
+          "charge": 0,
+          "parity": null,
+          "ctab": {
+            "nodes": [
+              {
+                "__type__": "Kekule.Atom",
+                "id": "source_C1",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 0,
+                  "y": 0,
+                  "__type__": "object"
+                },
+                "charge": 0,
+                "parity": null,
+                "isotopeId": "C"
+              },
+              {
+                "__type__": "Kekule.Atom",
+                "id": "source_C2",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 0,
+                  "y": 1,
+                  "__type__": "object"
+                },
+                "charge": 0,
+                "parity": null,
+                "isotopeId": "C"
+              }
+            ],
+            "anchorNodes": [],
+            "connectors": [
+              {
+                "__type__": "Kekule.Bond",
+                "id": "source_pi_bond",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "bondType": "covalent",
+                "bondOrder": 2,
+                "electronCount": 4,
+                "isInAromaticRing": false,
+                "connectedObjs": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "__type__": "Kekule.StructureConnectionTable"
+          }
+        },
+        {
+          "__type__": "Kekule.Molecule",
+          "id": "acceptor_molecule",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "needRecalcSize": true,
+          "renderOptions": {
+            "expanded": true,
+            "__type__": "object"
+          },
+          "charge": 0,
+          "parity": null,
+          "ctab": {
+            "nodes": [
+              {
+                "__type__": "Kekule.Atom",
+                "id": "acceptor_H",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 2,
+                  "y": 1,
+                  "__type__": "object"
+                },
+                "charge": 1,
+                "parity": null,
+                "isotopeId": "H"
+              }
+            ],
+            "anchorNodes": [],
+            "connectors": [],
+            "__type__": "Kekule.StructureConnectionTable"
+          }
+        },
+        {
+          "__type__": "Kekule.Glyph.ElectronPushingArrow",
+          "id": "electron_pair_arrow",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "coord2D": {
+            "x": 0,
+            "y": 0,
+            "__type__": "object"
+          },
+          "ctab": {
+            "nodes": [
+              {
+                "__type__": "Kekule.Glyph.PathGlyphNode",
+                "id": "electron_from",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 0,
+                  "y": 0.5,
+                  "__type__": "object"
+                },
+                "coord3D": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0,
+                  "__type__": "object"
+                },
+                "coordStickTarget": "@[0,2]",
+                "nodeType": "location",
+                "pathNodeParams": {
+                  "useStickingOffset": true,
+                  "__type__": "object"
+                }
+              },
+              {
+                "__type__": "Kekule.Glyph.PathGlyphNode",
+                "id": "electron_to",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 2,
+                  "y": 1,
+                  "__type__": "object"
+                },
+                "coord3D": {
+                  "__type__": "object"
+                },
+                "coordStickTarget": "@[1,0]",
+                "nodeType": "location",
+                "pathNodeParams": {
+                  "useStickingOffset": true,
+                  "__type__": "object"
+                }
+              }
+            ],
+            "anchorNodes": [],
+            "connectors": [
+              {
+                "__type__": "Kekule.Glyph.PathGlyphArcConnector",
+                "id": "electron_curve",
+                "interactMode": 3,
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "pathType": "A",
+                "pathParams": {
+                  "autoOffset": true,
+                  "electronCount": 2,
+                  "endArrowLength": 0.25,
+                  "endArrowWidth": 0.25,
+                  "endArrowType": "open",
+                  "endArrowSide": 0,
+                  "__type__": "object"
+                },
+                "controlPoints": [
+                  {
+                    "__type__": "Kekule.Glyph.PathGlyphArcConnectorControlNode",
+                    "id": "electron_control",
+                    "interactMode": 2,
+                    "coordPos2D": 0,
+                    "coordPos3D": 0,
+                    "coord2D": {
+                      "x": -0.14552137502179976,
+                      "y": 0.5820855000871991,
+                      "__type__": "object"
+                    },
+                    "coord3D": {
+                      "x": -0.14552137502179976,
+                      "y": 0.5820855000871991,
+                      "__type__": "object"
+                    },
+                    "enableIndirectCoord": true,
+                    "indirectCoordStorage": {
+                      "2": {
+                        "__type__": "object"
+                      },
+                      "3": {
+                        "__type__": "object"
+                      },
+                      "__type__": "object"
+                    },
+                    "distanceToChord": 0.6
+                  }
+                ],
+                "connectedObjs": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "__type__": "Kekule.StructureConnectionTable"
+          },
+          "electronCount": 2,
+          "directReceptor": {
+            "__type__": "Kekule.Atom",
+            "id": "acceptor_H",
+            "coordPos2D": 0,
+            "coordPos3D": 0,
+            "coord2D": {
+              "x": 2,
+              "y": 1,
+              "__type__": "object"
+            },
+            "charge": 1,
+            "parity": null,
+            "isotopeId": "H"
+          },
+          "directDonor": {
+            "__type__": "Kekule.Bond",
+            "id": "source_pi_bond",
+            "coordPos2D": 0,
+            "coordPos3D": 0,
+            "bondType": "covalent",
+            "bondOrder": 2,
+            "electronCount": 4,
+            "isInAromaticRing": false
+          },
+          "receptor": {
+            "__type__": "Kekule.Atom",
+            "id": "acceptor_H",
+            "coordPos2D": 0,
+            "coordPos3D": 0,
+            "coord2D": {
+              "x": 2,
+              "y": 1,
+              "__type__": "object"
+            },
+            "charge": 1,
+            "parity": null,
+            "isotopeId": "H"
+          },
+          "donor": {
+            "__type__": "Kekule.Bond",
+            "id": "source_pi_bond",
+            "coordPos2D": 0,
+            "coordPos3D": 0,
+            "bondType": "covalent",
+            "bondOrder": 2,
+            "electronCount": 4,
+            "isInAromaticRing": false
+          }
+        },
+        {
+          "id": "chemical_EtONa",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "needRecalcSize": true,
+          "renderOptions": {
+            "expanded": true,
+            "__type__": "object"
+          },
+          "coord2D": {
+            "x": 5,
+            "y": 2,
+            "__type__": "object"
+          },
+          "charge": 0,
+          "ctab": {
+            "nodes": [
+              {
+                "__type__": "Kekule.SubGroup",
+                "id": "chemical_EtONa_group",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "needRecalcSize": true,
+                "renderOptions": {
+                  "expanded": false,
+                  "customRtLabel": {
+                    "__type__": "object",
+                    "text": "EtONa"
+                  },
+                  "__type__": "object"
+                },
+                "coord2D": {
+                  "x": 0,
+                  "y": 0,
+                  "__type__": "object"
+                },
+                "charge": 0,
+                "parity": null,
+                "ctab": {
+                  "nodes": [
+                    {
+                      "__type__": "Kekule.Atom",
+                      "id": "chemical_EtONa_A0",
+                      "coordPos2D": 0,
+                      "coordPos3D": 0,
+                      "coord2D": {
+                        "x": 0,
+                        "y": 0,
+                        "__type__": "object"
+                      },
+                      "charge": -1,
+                      "parity": null,
+                      "isotopeId": "O"
+                    },
+                    {
+                      "__type__": "Kekule.Atom",
+                      "id": "chemical_EtONa_A1",
+                      "coordPos2D": 0,
+                      "coordPos3D": 0,
+                      "coord2D": {
+                        "x": 0.7,
+                        "y": -0.4,
+                        "__type__": "object"
+                      },
+                      "charge": 0,
+                      "parity": null,
+                      "isotopeId": "C"
+                    },
+                    {
+                      "__type__": "Kekule.Atom",
+                      "id": "chemical_EtONa_A2",
+                      "coordPos2D": 0,
+                      "coordPos3D": 0,
+                      "coord2D": {
+                        "x": 0.7,
+                        "y": -1.2,
+                        "__type__": "object"
+                      },
+                      "charge": 0,
+                      "parity": null,
+                      "isotopeId": "C"
+                    },
+                    {
+                      "__type__": "Kekule.Atom",
+                      "id": "chemical_EtONa_A3",
+                      "coordPos2D": 0,
+                      "coordPos3D": 0,
+                      "coord2D": {
+                        "x": 1.7,
+                        "y": -0.4,
+                        "__type__": "object"
+                      },
+                      "charge": 1,
+                      "parity": null,
+                      "isotopeId": "Na"
+                    }
+                  ],
+                  "anchorNodes": [
+                    0
+                  ],
+                  "connectors": [
+                    {
+                      "__type__": "Kekule.Bond",
+                      "id": "chemical_EtONa_B0",
+                      "coordPos2D": 0,
+                      "coordPos3D": 0,
+                      "parity": null,
+                      "bondType": "covalent",
+                      "bondOrder": 1,
+                      "electronCount": 2,
+                      "isInAromaticRing": false,
+                      "connectedObjs": [
+                        0,
+                        1
+                      ]
+                    },
+                    {
+                      "__type__": "Kekule.Bond",
+                      "id": "chemical_EtONa_B1",
+                      "coordPos2D": 0,
+                      "coordPos3D": 0,
+                      "parity": null,
+                      "bondType": "covalent",
+                      "bondOrder": 1,
+                      "electronCount": 2,
+                      "isInAromaticRing": false,
+                      "connectedObjs": [
+                        1,
+                        2
+                      ]
+                    }
+                  ],
+                  "__type__": "Kekule.StructureConnectionTable"
+                },
+                "formulaText": "EtONa"
+              }
+            ],
+            "anchorNodes": [],
+            "connectors": [],
+            "__type__": "Kekule.StructureConnectionTable"
+          },
+          "__type__": "Kekule.Molecule"
+        },
+        {
+          "id": "chemical_HCl",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "needRecalcSize": true,
+          "renderOptions": {
+            "expanded": true,
+            "__type__": "object"
+          },
+          "coord2D": {
+            "x": 5,
+            "y": 0,
+            "__type__": "object"
+          },
+          "charge": 0,
+          "formula": {
+            "sections": [
+              {
+                "__type__": "object",
+                "obj": {
+                  "__type__": "Kekule.Atom",
+                  "coordPos2D": 0,
+                  "coordPos3D": 0,
+                  "charge": 0,
+                  "parity": null,
+                  "isotopeId": "H"
+                },
+                "count": 1
+              },
+              {
+                "__type__": "object",
+                "obj": {
+                  "__type__": "Kekule.Atom",
+                  "coordPos2D": 0,
+                  "coordPos3D": 0,
+                  "charge": 0,
+                  "parity": null,
+                  "isotopeId": "Cl"
+                },
+                "count": 1
+              }
+            ],
+            "charge": 0,
+            "radical": 0,
+            "needRecalcSize": true,
+            "__type__": "Kekule.MolecularFormula"
+          },
+          "__type__": "Kekule.Molecule"
+        },
+        {
+          "__type__": "Kekule.Molecule",
+          "id": "chloride",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "needRecalcSize": true,
+          "renderOptions": {
+            "expanded": true,
+            "__type__": "object"
+          },
+          "charge": 0,
+          "parity": null,
+          "ctab": {
+            "nodes": [
+              {
+                "__type__": "Kekule.Atom",
+                "id": "chloride_atom",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 5,
+                  "y": -2,
+                  "__type__": "object"
+                },
+                "charge": -1,
+                "parity": null,
+                "isotopeId": "Cl"
+              }
+            ],
+            "anchorNodes": [],
+            "connectors": [],
+            "__type__": "Kekule.StructureConnectionTable"
+          }
+        },
+        {
+          "__type__": "Kekule.Glyph.ReactionArrow",
+          "id": "reaction_1",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "coord2D": {
+            "x": 6,
+            "y": -3,
+            "__type__": "object"
+          },
+          "ctab": {
+            "nodes": [
+              {
+                "__type__": "Kekule.Glyph.PathGlyphNode",
+                "id": "reaction_1_tail",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 0,
+                  "y": 0,
+                  "__type__": "object"
+                },
+                "coord3D": {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0,
+                  "__type__": "object"
+                },
+                "nodeType": "location",
+                "pathNodeParams": {
+                  "__type__": "object"
+                }
+              },
+              {
+                "__type__": "Kekule.Glyph.PathGlyphNode",
+                "id": "reaction_1_head",
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "coord2D": {
+                  "x": 1.4,
+                  "y": 0,
+                  "__type__": "object"
+                },
+                "coord3D": {
+                  "x": 1.4,
+                  "y": 0,
+                  "z": 0,
+                  "__type__": "object"
+                },
+                "nodeType": "location",
+                "pathNodeParams": {
+                  "__type__": "object"
+                }
+              }
+            ],
+            "anchorNodes": [],
+            "connectors": [
+              {
+                "__type__": "Kekule.Glyph.PathGlyphConnector",
+                "id": "reaction_1_line",
+                "interactMode": 2,
+                "coordPos2D": 0,
+                "coordPos3D": 0,
+                "pathType": "L",
+                "pathParams": {
+                  "autoOffset": false,
+                  "endArrowType": "open",
+                  "endArrowSide": 0,
+                  "lineCount": 1,
+                  "lineLength": 1.4,
+                  "reactionType": "normal",
+                  "endArrowLength": 0.28,
+                  "endArrowWidth": 0.25,
+                  "__type__": "object"
+                },
+                "connectedObjs": [
+                  0,
+                  1
+                ]
+              }
+            ],
+            "__type__": "Kekule.StructureConnectionTable"
+          },
+          "reactionType": "normal"
+        }
+      ],
+      "__type__": "Kekule.ChemObjList"
+    },
+    "__type__": "Kekule.ChemSpaceElement"
+  },
+  "enableAutoId": true,
+  "screenSize": {
+    "__type__": "object"
+  },
+  "__type__": "Kekule.ChemSpace"
+}

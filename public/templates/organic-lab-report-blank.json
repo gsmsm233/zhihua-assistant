@@ -1,0 +1,24 @@
+{
+  "student": {
+    "name": "",
+    "id": "",
+    "course": "",
+    "date": ""
+  },
+  "report": {
+    "title": "",
+    "purpose": "",
+    "principle": "",
+    "constants": [],
+    "dosage": [],
+    "apparatus": "",
+    "procedures": [],
+    "data": "",
+    "productAppearance": "",
+    "calculations": "",
+    "discussion": "",
+    "conclusion": "",
+    "originalWork": ""
+  },
+  "exportedAt": ""
+}

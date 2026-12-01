@@ -1,0 +1,143 @@
+{
+  "id": "chemical_EtONa",
+  "coordPos2D": 0,
+  "coordPos3D": 0,
+  "needRecalcSize": true,
+  "renderOptions": {
+    "expanded": true,
+    "__type__": "object"
+  },
+  "coord2D": {
+    "x": 5,
+    "y": 2,
+    "__type__": "object"
+  },
+  "charge": 0,
+  "ctab": {
+    "nodes": [
+      {
+        "__type__": "Kekule.SubGroup",
+        "id": "chemical_EtONa_group",
+        "coordPos2D": 0,
+        "coordPos3D": 0,
+        "needRecalcSize": true,
+        "renderOptions": {
+          "expanded": false,
+          "customRtLabel": {
+            "__type__": "object",
+            "text": "EtONa"
+          },
+          "__type__": "object"
+        },
+        "coord2D": {
+          "x": 0,
+          "y": 0,
+          "__type__": "object"
+        },
+        "charge": 0,
+        "parity": null,
+        "ctab": {
+          "nodes": [
+            {
+              "__type__": "Kekule.Atom",
+              "id": "chemical_EtONa_A0",
+              "coordPos2D": 0,
+              "coordPos3D": 0,
+              "coord2D": {
+                "x": 0,
+                "y": 0,
+                "__type__": "object"
+              },
+              "charge": -1,
+              "parity": null,
+              "isotopeId": "O"
+            },
+            {
+              "__type__": "Kekule.Atom",
+              "id": "chemical_EtONa_A1",
+              "coordPos2D": 0,
+              "coordPos3D": 0,
+              "coord2D": {
+                "x": 0.7,
+                "y": -0.4,
+                "__type__": "object"
+              },
+              "charge": 0,
+              "parity": null,
+              "isotopeId": "C"
+            },
+            {
+              "__type__": "Kekule.Atom",
+              "id": "chemical_EtONa_A2",
+              "coordPos2D": 0,
+              "coordPos3D": 0,
+              "coord2D": {
+                "x": 0.7,
+                "y": -1.2,
+                "__type__": "object"
+              },
+              "charge": 0,
+              "parity": null,
+              "isotopeId": "C"
+            },
+            {
+              "__type__": "Kekule.Atom",
+              "id": "chemical_EtONa_A3",
+              "coordPos2D": 0,
+              "coordPos3D": 0,
+              "coord2D": {
+                "x": 1.7,
+                "y": -0.4,
+                "__type__": "object"
+              },
+              "charge": 1,
+              "parity": null,
+              "isotopeId": "Na"
+            }
+          ],
+          "anchorNodes": [
+            0
+          ],
+          "connectors": [
+            {
+              "__type__": "Kekule.Bond",
+              "id": "chemical_EtONa_B0",
+              "coordPos2D": 0,
+              "coordPos3D": 0,
+              "parity": null,
+              "bondType": "covalent",
+              "bondOrder": 1,
+              "electronCount": 2,
+              "isInAromaticRing": false,
+              "connectedObjs": [
+                0,
+                1
+              ]
+            },
+            {
+              "__type__": "Kekule.Bond",
+              "id": "chemical_EtONa_B1",
+              "coordPos2D": 0,
+              "coordPos3D": 0,
+              "parity": null,
+              "bondType": "covalent",
+              "bondOrder": 1,
+              "electronCount": 2,
+              "isInAromaticRing": false,
+              "connectedObjs": [
+                1,
+                2
+              ]
+            }
+          ],
+          "__type__": "Kekule.StructureConnectionTable"
+        },
+        "formulaText": "EtONa"
+      }
+    ],
+    "anchorNodes": [],
+    "connectors": [],
+    "__type__": "Kekule.StructureConnectionTable"
+  },
+  "__type__": "Kekule.Molecule"
+}

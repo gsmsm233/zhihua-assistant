@@ -1,0 +1,49 @@
+{
+  "id": "chemical_HCl",
+  "coordPos2D": 0,
+  "coordPos3D": 0,
+  "needRecalcSize": true,
+  "renderOptions": {
+    "expanded": true,
+    "__type__": "object"
+  },
+  "coord2D": {
+    "x": 5,
+    "y": 0,
+    "__type__": "object"
+  },
+  "charge": 0,
+  "formula": {
+    "sections": [
+      {
+        "__type__": "object",
+        "obj": {
+          "__type__": "Kekule.Atom",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "charge": 0,
+          "parity": null,
+          "isotopeId": "H"
+        },
+        "count": 1
+      },
+      {
+        "__type__": "object",
+        "obj": {
+          "__type__": "Kekule.Atom",
+          "coordPos2D": 0,
+          "coordPos3D": 0,
+          "charge": 0,
+          "parity": null,
+          "isotopeId": "Cl"
+        },
+        "count": 1
+      }
+    ],
+    "charge": 0,
+    "radical": 0,
+    "needRecalcSize": true,
+    "__type__": "Kekule.MolecularFormula"
+  },
+  "__type__": "Kekule.Molecule"
+}

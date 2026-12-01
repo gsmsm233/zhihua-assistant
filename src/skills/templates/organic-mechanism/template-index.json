@@ -1,0 +1,35 @@
+{
+  "templateVersion": "20261111-native-reagent-mechanism",
+  "targetRuntime": "1.0.5.26110400",
+  "main": "mechanism-template.json",
+  "purpose": "Native component palette, not a chemical reaction answer. Adapt the real graphs and coordinates yourself.",
+  "examples": {
+    "electronAttachment": "electron-attachment-example.json",
+    "solvedHClMechanism": "HCl-mechanism-example.json"
+  },
+  "components": [
+    "EtONa-reagent.json",
+    "HCl-reagent.json",
+    "Cl-minus-reagent.json",
+    "reaction-arrow.json"
+  ],
+  "rules": [
+    "Do not use TextBlock for chemical reagents that need reaction extraction.",
+    "customRtLabel is a RichText object, not a plain string.",
+    "EtONa contains an actual C2H5O(-) + Na(+) graph under the collapsed SubGroup.",
+    "Never treat Et as an atomic isotope when complete chemistry is required.",
+    "Put electron arrow and donor/receptor objects in the same owner before binding.",
+    "coordStickTarget uses native owner-index paths, not atom IDs; update when ordering or topology changes.",
+    "Keep native donor/receptor references and electronCount=2; a decorative curve is insufficient.",
+    "Do not submit templates or answers to a live assessment."
+  ],
+  "sha256": {
+    "Cl-minus-reagent.json": "af2d5c4960d554216daddc11450f4e1c9e30f38b4d51a1e627b1004333d65da3",
+    "electron-attachment-example.json": "090642fc754b72dfa817559683dbb13e7f1cb525a839751431e0b9cb2d9e3ffe",
+    "EtONa-reagent.json": "694e249e9d65fdbd0479f2391a004ff90d5ce1dfea3c1bc6d804bc5244880ab1",
+    "HCl-mechanism-example.json": "d6437800995d7044805465ce704930e7acc9afe7c70c0c70aee2ecb99a5454f1",
+    "HCl-reagent.json": "1afe7fcab4b3044b2750eb3b7c712dca25d8074c77e952c572d3652d19521e00",
+    "mechanism-template.json": "e52b56b84960947000cf237f1408f3e38f012354c4ca9efb3ad72e356d5f210e",
+    "reaction-arrow.json": "c1b8148a535690052a5a2957fb901c25d842218820123fe270c6e2e676be9728"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "__type__": "Kekule.Molecule",
+  "id": "chloride",
+  "coordPos2D": 0,
+  "coordPos3D": 0,
+  "needRecalcSize": true,
+  "renderOptions": {
+    "expanded": true,
+    "__type__": "object"
+  },
+  "charge": 0,
+  "parity": null,
+  "ctab": {
+    "nodes": [
+      {
+        "__type__": "Kekule.Atom",
+        "id": "chloride_atom",
+        "coordPos2D": 0,
+        "coordPos3D": 0,
+        "coord2D": {
+          "x": 5,
+          "y": -2,
+          "__type__": "object"
+        },
+        "charge": -1,
+        "parity": null,
+        "isotopeId": "Cl"
+      }
+    ],
+    "anchorNodes": [],
+    "connectors": [],
+    "__type__": "Kekule.StructureConnectionTable"
+  }
+}
